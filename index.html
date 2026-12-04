@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gayatri Motors — Trusted Pre-Owned Cars | Vashi, Navi Mumbai</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-2: #1b2434;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #263248;
+      --accent: #e11d48;
+      --accent-hover: #be123c;
+    }
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 15, 23, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand { font-size: 1.2rem; font-weight: 800; letter-spacing: 0.3px; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 6px 10px;
+      border-radius: 8px;
+    }
+    nav a:hover { color: var(--text); background: var(--surface-2); }
+
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 44px 20px 24px;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; }
+    .hero p { margin: 0; color: var(--muted); max-width: 680px; }
+
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 36px 20px;
+      scroll-margin-top: 72px;
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .section-head h2 { margin: 0; font-size: 1.4rem; }
+    .section-head span { color: var(--muted); font-size: 0.88rem; }
+
+    .cars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .car-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      scroll-margin-top: 84px;
+    }
+    .car-card img {
+      width: 100%;
+      height: 205px;
+      object-fit: cover;
+      display: block;
+      background: var(--surface-2);
+    }
+    .car-body { padding: 16px; display: flex; flex-direction: column; flex: 1; }
+    .car-title { margin: 0 0 6px; font-size: 1.1rem; font-weight: 700; }
+    .car-specs { margin: 0 0 12px; color: var(--muted); font-size: 0.9rem; }
+    .car-price { font-size: 1.15rem; font-weight: 800; margin-bottom: 14px; }
+    .car-actions { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 13px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn:hover { border-color: #475569; }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .form-group { margin-bottom: 14px; }
+    label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 6px; color: #e2e8f0; }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    textarea { min-height: 90px; resize: vertical; }
+    .contact-item { margin-bottom: 14px; }
+    .contact-item strong { display: block; font-size: 0.85rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; }
+    .contact-item p { margin: 4px 0 0; font-size: 0.96rem; }
+    .quick-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 24px 16px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#">GAYATRI <span>MOTORS</span></a>
+      <nav aria-label="Primary">
+        <a href="#cars">Cars</a>
+        <a href="#enquiry">Enquiry</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h1>GAYATRI MOTORS – Trusted Pre-Owned Cars</h1>
+    <p>Kopari Gaon Sec 26, Vashi, Palm Beach Road • Browse current inventory, copy direct links for any car, or connect directly via call or WhatsApp.</p>
+  </div>
+
+  <!-- CARS SECTION -->
+  <section id="cars">
+    <div class="section-head">
+      <h2>Available Cars</h2>
+      <span>Direct car links for sharing</span>
+    </div>
+
+    <div class="cars-grid">
+      <article class="car-card" id="i20">
+        <img src="images/i20.jpg" alt="2016 Hyundai i20 Asta" />
+        <div class="car-body">
+          <h3 class="car-title">2016 Hyundai i20 Asta</h3>
+          <p class="car-specs">Petrol • Manual • 52,000 km • Hatchback</p>
+          <div class="car-price">₹4,75,000</div>
+          <div class="car-actions">
+            <a class="btn btn-primary" href="https://wa.me/919321570021?text=Hi%20Gayatri%20Motors%2C%20I%20want%20details%20for%202016%20Hyundai%20i20%20Asta">WhatsApp</a>
+            <button class="btn" type="button" onclick="copyCarUrl('https://gayatrimotors.github.io/#i20', this)">Copy Link</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="car-card" id="crysta">
+        <img src="images/crysta.jpg" alt="2017 Toyota Innova Crysta 2.4 G" />
+        <div class="car-body">
+          <h3 class="car-title">2017 Toyota Innova Crysta 2.4 G</h3>
+          <p class="car-specs">Diesel • Manual • 68,000 km • MPV</p>
+          <div class="car-price">₹13,90,000</div>
+          <div class="car-actions">
+            <a class="btn btn-primary" href="https://wa.me/919321570021?text=Hi%20Gayatri%20Motors%2C%20I%20want%20details%20for%202017%20Toyota%20Innova%20Crysta%202.4%20G">WhatsApp</a>
+            <button class="btn" type="button" onclick="copyCarUrl('https://gayatrimotors.github.io/#crysta', this)">Copy Link</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ENQUIRY SECTION -->
