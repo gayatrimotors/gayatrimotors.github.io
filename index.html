@@ -29,7 +29,7 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(11, 15, 23, 0.92);
+      background: rgba(11, 15, 23, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -45,12 +45,12 @@
     }
     .brand { font-size: 1.2rem; font-weight: 800; letter-spacing: 0.3px; }
     .brand span { color: var(--accent); }
-    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav { display: flex; gap: 14px; flex-wrap: wrap; }
     nav a {
       font-size: 0.92rem;
       font-weight: 600;
       color: var(--muted);
-      padding: 6px 10px;
+      padding: 7px 12px;
       border-radius: 8px;
     }
     nav a:hover { color: var(--text); background: var(--surface-2); }
@@ -58,16 +58,16 @@
     .hero {
       max-width: 1100px;
       margin: 0 auto;
-      padding: 44px 20px 24px;
+      padding: 40px 20px 20px;
     }
-    .hero h1 { margin: 0 0 10px; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.15; }
     .hero p { margin: 0; color: var(--muted); max-width: 680px; }
 
     section {
       max-width: 1100px;
       margin: 0 auto;
-      padding: 36px 20px;
-      scroll-margin-top: 72px;
+      padding: 34px 20px;
+      scroll-margin-top: 76px;
     }
     .section-head {
       display: flex;
@@ -93,19 +93,19 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      scroll-margin-top: 84px;
+      scroll-margin-top: 86px;
     }
     .car-card img {
       width: 100%;
-      height: 205px;
+      height: 210px;
       object-fit: cover;
       display: block;
       background: var(--surface-2);
     }
     .car-body { padding: 16px; display: flex; flex-direction: column; flex: 1; }
-    .car-title { margin: 0 0 6px; font-size: 1.1rem; font-weight: 700; }
+    .car-title { margin: 0 0 6px; font-size: 1.12rem; font-weight: 700; }
     .car-specs { margin: 0 0 12px; color: var(--muted); font-size: 0.9rem; }
-    .car-price { font-size: 1.15rem; font-weight: 800; margin-bottom: 14px; }
+    .car-price { font-size: 1.18rem; font-weight: 800; margin-bottom: 14px; }
     .car-actions { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; }
 
     .btn {
@@ -182,7 +182,7 @@
 
   <div class="hero">
     <h1>GAYATRI MOTORS – Trusted Pre-Owned Cars</h1>
-    <p>Kopari Gaon Sec 26, Vashi, Palm Beach Road • Browse current inventory, copy direct links for any car, or connect directly via call or WhatsApp.</p>
+    <p>Kopari Gaon Sec 26, Vashi, Palm Beach Road • Browse current stock, copy direct links for any car, or connect directly by call or WhatsApp.</p>
   </div>
 
   <!-- CARS SECTION -->
@@ -193,28 +193,15 @@
     </div>
 
     <div class="cars-grid">
-      <article class="car-card" id="i20">
-        <img src="images/i20.jpg" alt="2016 Hyundai i20 Asta" />
+      <article class="car-card" id="xl6">
+        <img src="images/ertiga.jpg.png" alt="2025 Maruti Suzuki XL6 Petrol + CNG" />
         <div class="car-body">
-          <h3 class="car-title">2016 Hyundai i20 Asta</h3>
-          <p class="car-specs">Petrol • Manual • 52,000 km • Hatchback</p>
-          <div class="car-price">₹4,75,000</div>
+          <h3 class="car-title">2025 Maruti Suzuki XL6 (Petrol + CNG)</h3>
+          <p class="car-specs">Petrol + CNG • Single Owner • 9,000 km • Full Insurance</p>
+          <div class="car-price">₹12,00,000</div>
           <div class="car-actions">
-            <a class="btn btn-primary" href="https://wa.me/919321570021?text=Hi%20Gayatri%20Motors%2C%20I%20want%20details%20for%202016%20Hyundai%20i20%20Asta">WhatsApp</a>
-            <button class="btn" type="button" onclick="copyCarUrl('https://gayatrimotors.github.io/#i20', this)">Copy Link</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="car-card" id="crysta">
-        <img src="images/crysta.jpg" alt="2017 Toyota Innova Crysta 2.4 G" />
-        <div class="car-body">
-          <h3 class="car-title">2017 Toyota Innova Crysta 2.4 G</h3>
-          <p class="car-specs">Diesel • Manual • 68,000 km • MPV</p>
-          <div class="car-price">₹13,90,000</div>
-          <div class="car-actions">
-            <a class="btn btn-primary" href="https://wa.me/919321570021?text=Hi%20Gayatri%20Motors%2C%20I%20want%20details%20for%202017%20Toyota%20Innova%20Crysta%202.4%20G">WhatsApp</a>
-            <button class="btn" type="button" onclick="copyCarUrl('https://gayatrimotors.github.io/#crysta', this)">Copy Link</button>
+            <a class="btn btn-primary" href="https://wa.me/919321570021?text=Hi%20Gayatri%20Motors%2C%20I%20want%20details%20for%202025%20Maruti%20Suzuki%20XL6%20(Petrol%20%2B%20CNG)%20priced%20at%20%E2%82%B912%20Lakh">WhatsApp</a>
+            <button class="btn" type="button" onclick="copyCarUrl('https://gayatrimotors.github.io/#xl6', this)">Copy Link</button>
           </div>
         </div>
       </article>
@@ -222,3 +209,94 @@
   </section>
 
   <!-- ENQUIRY SECTION -->
+  <section id="enquiry">
+    <div class="section-head">
+      <h2>Customer Enquiry</h2>
+      <span>Request details or schedule a visit</span>
+    </div>
+
+    <div class="two-col">
+      <div class="panel">
+        <!-- Replace YOUR_FORMSPREE_ID with your Formspree form ID -->
+        <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+          <div class="form-group">
+            <label for="cust-name">Your Name</label>
+            <input id="cust-name" name="name" type="text" required placeholder="Enter full name" />
+          </div>
+          <div class="form-group">
+            <label for="cust-phone">Phone / WhatsApp Number</label>
+            <input id="cust-phone" name="phone" type="tel" required placeholder="10-digit mobile number" />
+          </div>
+          <div class="form-group">
+            <label for="cust-car">Car of Interest</label>
+            <select id="cust-car" name="car">
+              <option value="2025 Maruti Suzuki XL6 (Petrol + CNG) - ₹12 Lakh">2025 Maruti Suzuki XL6 (Petrol + CNG) – ₹12 Lakh</option>
+              <option value="General Stock Enquiry">General Stock Enquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cust-msg">Message or Preferred Visit Time</label>
+            <textarea id="cust-msg" name="message" placeholder="Ask about insurance, RC transfer, exchange, or viewing time..."></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>Prefer Instant Call or WhatsApp?</h3>
+        <p style="color: var(--muted);">Reach Gayatri Motors directly on WhatsApp Business (9321570021) or call / WhatsApp 9892011897 for availability, photos, and test drive slots.</p>
+        <div class="quick-btns">
+          <a class="btn btn-primary" href="https://wa.me/919321570021?text=Hi%20Gayatri%20Motors%2C%20I%20would%20like%20to%20enquire%20about%20the%202025%20XL6.">WhatsApp Business</a>
+          <a class="btn" href="tel:+919892011897">Call 9892011897</a>
+          <a class="btn" href="https://wa.me/919892011897?text=Hi%20Gayatri%20Motors%2C%20I%20would%20like%20to%20enquire%20about%20available%20cars.">WhatsApp 9892011897</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT US SECTION -->
+  <section id="contact">
+    <div class="section-head">
+      <h2>Contact Us</h2>
+      <span>Showroom &amp; direct lines</span>
+    </div>
+
+    <div class="panel two-col">
+      <div>
+        <div class="contact-item">
+          <strong>Dealership</strong>
+          <p>GAYATRI MOTORS – Trusted Pre-Owned Cars</p>
+        </div>
+        <div class="contact-item">
+          <strong>Location</strong>
+          <p>Kopari Gaon Sec 26, Vashi, Palm Beach Road</p>
+        </div>
+      </div>
+      <div>
+        <div class="contact-item">
+          <strong>Call / WhatsApp</strong>
+          <p><a href="tel:+919892011897">9892011897</a></p>
+        </div>
+        <div class="contact-item">
+          <strong>WhatsApp Business</strong>
+          <p><a href="https://wa.me/919321570021">9321570021</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    GAYATRI MOTORS – Trusted Pre-Owned Cars • Kopari Gaon Sec 26, Vashi, Palm Beach Road
+  </footer>
+
+  <script>
+    function copyCarUrl(url, btn) {
+      navigator.clipboard.writeText(url).then(() => {
+        const prev = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = prev; }, 1500);
+      });
+    }
+  </script>
+</body>
+</html>
